@@ -6,4 +6,4 @@ Welcome to the CS303 Assignment 1, Question 2 wiki!
 - 5. All three conditions are tested.
 - 6. The value of y1 is greater than y2 from 0-20.
 - 7. The value of y1 is less than y2 from 30-100.
-- 6. The program ends with returning zero.
+- 8. The conclusion is that the value of y1 is greater at first and then y2 is greater from 30 onwards.
