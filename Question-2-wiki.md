@@ -1,4 +1,4 @@
-Welcome to the CS303 wiki!
+Welcome to the CS303 Assignment 1, Question 2 wiki!
 - 1. This wiki details the step to create the program.
 - 2. At first, iostream is included to run the cout.
 - 3. Then, integers n, y1 and y2 are introduced inside the main.
