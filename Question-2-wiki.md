@@ -1,0 +1,7 @@
+Welcome to the CS303 wiki!
+- 1. This wiki details the step to create the program.
+- 2. At first, iostream is included to run the cout.
+- 3. Then, integers n, y1 and y2 are introduced inside the main.
+- 4. The values of y1 and y2 are assigned inside a for loop.
+- 5. All three conditions are tested.
+- 6. The program ends with returning zero.
